@@ -37,7 +37,7 @@ The adverse reactions reported in adults in the weight-reduction trials of the c
 | Column | Meaning |
 |---|---|
 | `product`, `active_ingredient` | Wegovy (semaglutide) or Zepbound (tirzepatide) |
-| `label_table` | The label table the row comes from (see Sources for the trials each table pools) |
+| `label_table` | The label table the row comes from (see Sources for the trials each table pools); discontinuation rates come from the text of section 6.1 |
 | `measure` | `adverse_reaction` (reported in at least 2% of treated patients and more often than with placebo) or `discontinued_due_to_adverse_reactions` |
 | `reaction` | Adverse reaction as named in the label |
 | `arm`, `arm_n` | Placebo or the dose, and the number of patients in that column |
