@@ -1,0 +1,109 @@
+product,active_ingredient,label_table,measure,reaction,arm,arm_n,percent_as_printed,percent,grouped_terms,label_revised
+Wegovy,semaglutide,Table 3,adverse_reaction,Nausea,Placebo,1261,16,16,,2026-06
+Wegovy,semaglutide,Table 3,adverse_reaction,Nausea,Wegovy 2.4 mg injection,2116,44,44,,2026-06
+Wegovy,semaglutide,Table 3,adverse_reaction,Diarrhea,Placebo,1261,16,16,,2026-06
+Wegovy,semaglutide,Table 3,adverse_reaction,Diarrhea,Wegovy 2.4 mg injection,2116,30,30,,2026-06
+Wegovy,semaglutide,Table 3,adverse_reaction,Vomiting,Placebo,1261,6,6,,2026-06
+Wegovy,semaglutide,Table 3,adverse_reaction,Vomiting,Wegovy 2.4 mg injection,2116,24,24,,2026-06
+Wegovy,semaglutide,Table 3,adverse_reaction,Constipation,Placebo,1261,11,11,,2026-06
+Wegovy,semaglutide,Table 3,adverse_reaction,Constipation,Wegovy 2.4 mg injection,2116,24,24,,2026-06
+Wegovy,semaglutide,Table 3,adverse_reaction,Abdominal Pain,Placebo,1261,10,10,"Includes upper and lower abdominal pain, gastrointestinal pain, abdominal tenderness and discomfort, epigastric discomfort",2026-06
+Wegovy,semaglutide,Table 3,adverse_reaction,Abdominal Pain,Wegovy 2.4 mg injection,2116,20,20,"Includes upper and lower abdominal pain, gastrointestinal pain, abdominal tenderness and discomfort, epigastric discomfort",2026-06
+Wegovy,semaglutide,Table 3,adverse_reaction,Headache,Placebo,1261,10,10,,2026-06
+Wegovy,semaglutide,Table 3,adverse_reaction,Headache,Wegovy 2.4 mg injection,2116,14,14,,2026-06
+Wegovy,semaglutide,Table 3,adverse_reaction,Fatigue,Placebo,1261,5,5,Includes fatigue and asthenia,2026-06
+Wegovy,semaglutide,Table 3,adverse_reaction,Fatigue,Wegovy 2.4 mg injection,2116,11,11,Includes fatigue and asthenia,2026-06
+Wegovy,semaglutide,Table 3,adverse_reaction,Dyspepsia,Placebo,1261,3,3,,2026-06
+Wegovy,semaglutide,Table 3,adverse_reaction,Dyspepsia,Wegovy 2.4 mg injection,2116,9,9,,2026-06
+Wegovy,semaglutide,Table 3,adverse_reaction,Dizziness,Placebo,1261,4,4,,2026-06
+Wegovy,semaglutide,Table 3,adverse_reaction,Dizziness,Wegovy 2.4 mg injection,2116,8,8,,2026-06
+Wegovy,semaglutide,Table 3,adverse_reaction,Abdominal Distension,Placebo,1261,5,5,,2026-06
+Wegovy,semaglutide,Table 3,adverse_reaction,Abdominal Distension,Wegovy 2.4 mg injection,2116,7,7,,2026-06
+Wegovy,semaglutide,Table 3,adverse_reaction,Eructation,Placebo,1261,<1,,,2026-06
+Wegovy,semaglutide,Table 3,adverse_reaction,Eructation,Wegovy 2.4 mg injection,2116,7,7,,2026-06
+Wegovy,semaglutide,Table 3,adverse_reaction,Hypoglycemia in T2DM,Placebo,1261,2,2,"Blood glucose below 54 mg/dL with or without symptoms, or severe hypoglycemia, in patients with type 2 diabetes not on insulin (one trial: Wegovy N=403, placebo N=402)",2026-06
+Wegovy,semaglutide,Table 3,adverse_reaction,Hypoglycemia in T2DM,Wegovy 2.4 mg injection,2116,6,6,"Blood glucose below 54 mg/dL with or without symptoms, or severe hypoglycemia, in patients with type 2 diabetes not on insulin (one trial: Wegovy N=403, placebo N=402)",2026-06
+Wegovy,semaglutide,Table 3,adverse_reaction,Flatulence,Placebo,1261,4,4,,2026-06
+Wegovy,semaglutide,Table 3,adverse_reaction,Flatulence,Wegovy 2.4 mg injection,2116,6,6,,2026-06
+Wegovy,semaglutide,Table 3,adverse_reaction,Gastroenteritis,Placebo,1261,4,4,,2026-06
+Wegovy,semaglutide,Table 3,adverse_reaction,Gastroenteritis,Wegovy 2.4 mg injection,2116,6,6,,2026-06
+Wegovy,semaglutide,Table 3,adverse_reaction,Gastroesophageal Reflux Disease,Placebo,1261,3,3,,2026-06
+Wegovy,semaglutide,Table 3,adverse_reaction,Gastroesophageal Reflux Disease,Wegovy 2.4 mg injection,2116,5,5,,2026-06
+Wegovy,semaglutide,Table 3,adverse_reaction,Gastritis,Placebo,1261,1,1,"Includes chronic, erosive and reflux gastritis",2026-06
+Wegovy,semaglutide,Table 3,adverse_reaction,Gastritis,Wegovy 2.4 mg injection,2116,4,4,"Includes chronic, erosive and reflux gastritis",2026-06
+Wegovy,semaglutide,Table 3,adverse_reaction,Gastroenteritis Viral,Placebo,1261,3,3,,2026-06
+Wegovy,semaglutide,Table 3,adverse_reaction,Gastroenteritis Viral,Wegovy 2.4 mg injection,2116,4,4,,2026-06
+Wegovy,semaglutide,Table 3,adverse_reaction,Hair Loss,Placebo,1261,1,1,,2026-06
+Wegovy,semaglutide,Table 3,adverse_reaction,Hair Loss,Wegovy 2.4 mg injection,2116,3,3,,2026-06
+Wegovy,semaglutide,Table 3,adverse_reaction,Dysesthesia,Placebo,1261,1,1,"Includes paresthesia, hyperesthesia, burning sensation, allodynia, skin burning, pain of skin and sensitive skin",2026-06
+Wegovy,semaglutide,Table 3,adverse_reaction,Dysesthesia,Wegovy 2.4 mg injection,2116,2,2,"Includes paresthesia, hyperesthesia, burning sensation, allodynia, skin burning, pain of skin and sensitive skin",2026-06
+Wegovy,semaglutide,Section 6.1 (text),discontinued_due_to_adverse_reactions,,Placebo,1261,3.2,3.2,,2026-06
+Wegovy,semaglutide,Section 6.1 (text),discontinued_due_to_adverse_reactions,,Wegovy 2.4 mg injection,2116,6.8,6.8,,2026-06
+Zepbound,tirzepatide,Table 1,adverse_reaction,Nausea,Placebo,958,8,8,,2026-11
+Zepbound,tirzepatide,Table 1,adverse_reaction,Nausea,Zepbound 5 mg,630,25,25,,2026-11
+Zepbound,tirzepatide,Table 1,adverse_reaction,Nausea,Zepbound 10 mg,948,29,29,,2026-11
+Zepbound,tirzepatide,Table 1,adverse_reaction,Nausea,Zepbound 15 mg,941,28,28,,2026-11
+Zepbound,tirzepatide,Table 1,adverse_reaction,Diarrhea,Placebo,958,8,8,Includes diarrhea and frequent bowel movements,2026-11
+Zepbound,tirzepatide,Table 1,adverse_reaction,Diarrhea,Zepbound 5 mg,630,19,19,Includes diarrhea and frequent bowel movements,2026-11
+Zepbound,tirzepatide,Table 1,adverse_reaction,Diarrhea,Zepbound 10 mg,948,21,21,Includes diarrhea and frequent bowel movements,2026-11
+Zepbound,tirzepatide,Table 1,adverse_reaction,Diarrhea,Zepbound 15 mg,941,23,23,Includes diarrhea and frequent bowel movements,2026-11
+Zepbound,tirzepatide,Table 1,adverse_reaction,Vomiting,Placebo,958,2,2,,2026-11
+Zepbound,tirzepatide,Table 1,adverse_reaction,Vomiting,Zepbound 5 mg,630,8,8,,2026-11
+Zepbound,tirzepatide,Table 1,adverse_reaction,Vomiting,Zepbound 10 mg,948,11,11,,2026-11
+Zepbound,tirzepatide,Table 1,adverse_reaction,Vomiting,Zepbound 15 mg,941,13,13,,2026-11
+Zepbound,tirzepatide,Table 1,adverse_reaction,Constipation,Placebo,958,5,5,Includes constipation and hard feces,2026-11
+Zepbound,tirzepatide,Table 1,adverse_reaction,Constipation,Zepbound 5 mg,630,17,17,Includes constipation and hard feces,2026-11
+Zepbound,tirzepatide,Table 1,adverse_reaction,Constipation,Zepbound 10 mg,948,14,14,Includes constipation and hard feces,2026-11
+Zepbound,tirzepatide,Table 1,adverse_reaction,Constipation,Zepbound 15 mg,941,11,11,Includes constipation and hard feces,2026-11
+Zepbound,tirzepatide,Table 1,adverse_reaction,Abdominal Pain,Placebo,958,5,5,"Includes abdominal discomfort, abdominal pain, lower and upper abdominal pain and abdominal tenderness",2026-11
+Zepbound,tirzepatide,Table 1,adverse_reaction,Abdominal Pain,Zepbound 5 mg,630,9,9,"Includes abdominal discomfort, abdominal pain, lower and upper abdominal pain and abdominal tenderness",2026-11
+Zepbound,tirzepatide,Table 1,adverse_reaction,Abdominal Pain,Zepbound 10 mg,948,9,9,"Includes abdominal discomfort, abdominal pain, lower and upper abdominal pain and abdominal tenderness",2026-11
+Zepbound,tirzepatide,Table 1,adverse_reaction,Abdominal Pain,Zepbound 15 mg,941,10,10,"Includes abdominal discomfort, abdominal pain, lower and upper abdominal pain and abdominal tenderness",2026-11
+Zepbound,tirzepatide,Table 1,adverse_reaction,Dyspepsia,Placebo,958,4,4,,2026-11
+Zepbound,tirzepatide,Table 1,adverse_reaction,Dyspepsia,Zepbound 5 mg,630,9,9,,2026-11
+Zepbound,tirzepatide,Table 1,adverse_reaction,Dyspepsia,Zepbound 10 mg,948,9,9,,2026-11
+Zepbound,tirzepatide,Table 1,adverse_reaction,Dyspepsia,Zepbound 15 mg,941,10,10,,2026-11
+Zepbound,tirzepatide,Table 1,adverse_reaction,Injection Site Reactions,Placebo,958,2,2,"Includes injection site bruising, erythema, pruritus, pain, rash and reaction",2026-11
+Zepbound,tirzepatide,Table 1,adverse_reaction,Injection Site Reactions,Zepbound 5 mg,630,6,6,"Includes injection site bruising, erythema, pruritus, pain, rash and reaction",2026-11
+Zepbound,tirzepatide,Table 1,adverse_reaction,Injection Site Reactions,Zepbound 10 mg,948,8,8,"Includes injection site bruising, erythema, pruritus, pain, rash and reaction",2026-11
+Zepbound,tirzepatide,Table 1,adverse_reaction,Injection Site Reactions,Zepbound 15 mg,941,8,8,"Includes injection site bruising, erythema, pruritus, pain, rash and reaction",2026-11
+Zepbound,tirzepatide,Table 1,adverse_reaction,Fatigue,Placebo,958,3,3,"Includes asthenia, fatigue, lethargy and malaise",2026-11
+Zepbound,tirzepatide,Table 1,adverse_reaction,Fatigue,Zepbound 5 mg,630,5,5,"Includes asthenia, fatigue, lethargy and malaise",2026-11
+Zepbound,tirzepatide,Table 1,adverse_reaction,Fatigue,Zepbound 10 mg,948,6,6,"Includes asthenia, fatigue, lethargy and malaise",2026-11
+Zepbound,tirzepatide,Table 1,adverse_reaction,Fatigue,Zepbound 15 mg,941,7,7,"Includes asthenia, fatigue, lethargy and malaise",2026-11
+Zepbound,tirzepatide,Table 1,adverse_reaction,Hypersensitivity Reactions,Placebo,958,3,3,,2026-11
+Zepbound,tirzepatide,Table 1,adverse_reaction,Hypersensitivity Reactions,Zepbound 5 mg,630,5,5,,2026-11
+Zepbound,tirzepatide,Table 1,adverse_reaction,Hypersensitivity Reactions,Zepbound 10 mg,948,5,5,,2026-11
+Zepbound,tirzepatide,Table 1,adverse_reaction,Hypersensitivity Reactions,Zepbound 15 mg,941,5,5,,2026-11
+Zepbound,tirzepatide,Table 1,adverse_reaction,Eructation,Placebo,958,1,1,,2026-11
+Zepbound,tirzepatide,Table 1,adverse_reaction,Eructation,Zepbound 5 mg,630,4,4,,2026-11
+Zepbound,tirzepatide,Table 1,adverse_reaction,Eructation,Zepbound 10 mg,948,5,5,,2026-11
+Zepbound,tirzepatide,Table 1,adverse_reaction,Eructation,Zepbound 15 mg,941,5,5,,2026-11
+Zepbound,tirzepatide,Table 1,adverse_reaction,Hair Loss,Placebo,958,1,1,,2026-11
+Zepbound,tirzepatide,Table 1,adverse_reaction,Hair Loss,Zepbound 5 mg,630,5,5,,2026-11
+Zepbound,tirzepatide,Table 1,adverse_reaction,Hair Loss,Zepbound 10 mg,948,4,4,,2026-11
+Zepbound,tirzepatide,Table 1,adverse_reaction,Hair Loss,Zepbound 15 mg,941,5,5,,2026-11
+Zepbound,tirzepatide,Table 1,adverse_reaction,Gastroesophageal Reflux Disease,Placebo,958,2,2,,2026-11
+Zepbound,tirzepatide,Table 1,adverse_reaction,Gastroesophageal Reflux Disease,Zepbound 5 mg,630,4,4,,2026-11
+Zepbound,tirzepatide,Table 1,adverse_reaction,Gastroesophageal Reflux Disease,Zepbound 10 mg,948,4,4,,2026-11
+Zepbound,tirzepatide,Table 1,adverse_reaction,Gastroesophageal Reflux Disease,Zepbound 15 mg,941,5,5,,2026-11
+Zepbound,tirzepatide,Table 1,adverse_reaction,Flatulence,Placebo,958,2,2,,2026-11
+Zepbound,tirzepatide,Table 1,adverse_reaction,Flatulence,Zepbound 5 mg,630,3,3,,2026-11
+Zepbound,tirzepatide,Table 1,adverse_reaction,Flatulence,Zepbound 10 mg,948,3,3,,2026-11
+Zepbound,tirzepatide,Table 1,adverse_reaction,Flatulence,Zepbound 15 mg,941,4,4,,2026-11
+Zepbound,tirzepatide,Table 1,adverse_reaction,Abdominal Distension,Placebo,958,2,2,,2026-11
+Zepbound,tirzepatide,Table 1,adverse_reaction,Abdominal Distension,Zepbound 5 mg,630,3,3,,2026-11
+Zepbound,tirzepatide,Table 1,adverse_reaction,Abdominal Distension,Zepbound 10 mg,948,3,3,,2026-11
+Zepbound,tirzepatide,Table 1,adverse_reaction,Abdominal Distension,Zepbound 15 mg,941,4,4,,2026-11
+Zepbound,tirzepatide,Table 1,adverse_reaction,Dizziness,Placebo,958,2,2,,2026-11
+Zepbound,tirzepatide,Table 1,adverse_reaction,Dizziness,Zepbound 5 mg,630,4,4,,2026-11
+Zepbound,tirzepatide,Table 1,adverse_reaction,Dizziness,Zepbound 10 mg,948,5,5,,2026-11
+Zepbound,tirzepatide,Table 1,adverse_reaction,Dizziness,Zepbound 15 mg,941,4,4,,2026-11
+Zepbound,tirzepatide,Table 1,adverse_reaction,Hypotension,Placebo,958,0,0,"Includes decreased blood pressure, hypotension and orthostatic hypotension",2026-11
+Zepbound,tirzepatide,Table 1,adverse_reaction,Hypotension,Zepbound 5 mg,630,1,1,"Includes decreased blood pressure, hypotension and orthostatic hypotension",2026-11
+Zepbound,tirzepatide,Table 1,adverse_reaction,Hypotension,Zepbound 10 mg,948,1,1,"Includes decreased blood pressure, hypotension and orthostatic hypotension",2026-11
+Zepbound,tirzepatide,Table 1,adverse_reaction,Hypotension,Zepbound 15 mg,941,2,2,"Includes decreased blood pressure, hypotension and orthostatic hypotension",2026-11
+Zepbound,tirzepatide,Section 6.1 (text),discontinued_due_to_adverse_reactions,,Placebo,958,3.4,3.4,,2026-11
+Zepbound,tirzepatide,Section 6.1 (text),discontinued_due_to_adverse_reactions,,Zepbound 5 mg,630,4.8,4.8,,2026-11
+Zepbound,tirzepatide,Section 6.1 (text),discontinued_due_to_adverse_reactions,,Zepbound 10 mg,948,6.3,6.3,,2026-11
+Zepbound,tirzepatide,Section 6.1 (text),discontinued_due_to_adverse_reactions,,Zepbound 15 mg,941,6.7,6.7,,2026-11
