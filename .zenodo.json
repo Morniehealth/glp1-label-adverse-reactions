@@ -1,0 +1,35 @@
+{
+  "upload_type": "dataset",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "language": "eng",
+  "version": "2026.12",
+  "creators": [
+    {
+      "name": "Mornie Health Inc."
+    }
+  ],
+  "title": "GLP-1 Label Adverse Reactions (Wegovy and Zepbound)",
+  "description": "<p>Common adverse reactions from the FDA prescribing information for Wegovy (semaglutide) injection, Table 3, and Zepbound (tirzepatide) injection, Table 1, with each reaction's percentage by treatment arm as printed, plus the percentage of patients who stopped treatment because of adverse reactions (Section 6.1). Version 2026.12.</p><p>File: <code>mornie-glp1-label-adverse-reactions-2026-12.csv</code> (108 rows: product, active ingredient, label table, measure, reaction, arm, arm size, percent as printed, numeric percent, grouped terms and label revision date). Labels used: Wegovy revised June 2026; Zepbound revised November 2026.</p><p>Compiled by Mornie Health Inc. from the FDA labels. Compounded semaglutide and tirzepatide are not FDA-approved and are not covered by these labels. Not medical advice. More open data: <a href=\"https://mornie.health/research/glp-1-data\">https://mornie.health/research/glp-1-data</a></p>",
+  "keywords": [
+    "GLP-1",
+    "Wegovy",
+    "Zepbound",
+    "semaglutide",
+    "tirzepatide",
+    "adverse reactions",
+    "side effects",
+    "FDA label"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://huggingface.co/datasets/Morniehealth/glp1-label-adverse-reactions",
+      "relation": "isIdenticalTo",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://mornie.health/research/glp-1-data",
+      "relation": "isDocumentedBy"
+    }
+  ]
+}
