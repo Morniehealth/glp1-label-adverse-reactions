@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "GLP-1 Label Adverse Reactions (Wegovy and Zepbound)"
+authors:
+  - name: "Mornie Health Inc."
+version: "2026.12"
+date-released: "2026-12-06"
+license: CC-BY-4.0
+url: "https://mornie.health/research/glp-1-data"
+repository: "https://huggingface.co/datasets/Morniehealth/glp1-label-adverse-reactions"
+abstract: "Common adverse reactions from the FDA labels for Wegovy (Table 3) and Zepbound (Table 1) by treatment arm as printed, plus discontinuation because of adverse reactions: 108 rows with the label table and revision date."
+keywords:
+  - "GLP-1"
+  - "Wegovy"
+  - "Zepbound"
+  - "semaglutide"
+  - "tirzepatide"
+  - "adverse reactions"
+  - "side effects"
+  - "FDA label"
